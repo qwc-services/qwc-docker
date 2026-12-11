@@ -14,11 +14,11 @@ x-qwc-service-variables: &qwc-service-variables
   # TENANT_HEADER: Tenant
 
 services:
-  
+
   qwc-postgis:
-    image: sourcepole/qwc-base-db:18 # 16 refers to the Postgres major version
+    image: sourcepole/qwc-base-db:18 # 18 refers to the Postgres major version
     environment:
-      POSTGRES_PASSWORD: '' # TODO: Set your postgres password here!
+      POSTGRES_PASSWORD: $POSTGRES_PASSWORD # TODO: Set your postgres password in .env or here!
     volumes:
       - ./volumes/db:/var/lib/postgresql/docker
       # NOTE: Remove this line if you don't want/need the demo data
