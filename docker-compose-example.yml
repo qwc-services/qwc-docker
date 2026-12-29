@@ -278,7 +278,7 @@ services:
   #     - ./pg_service.conf:/srv/pg_service.conf:ro
 
   qwc-api-gateway:
-    image: nginx:1.29
+    image: nginx:1
     ports:
       # NOTE: The port the qwc application runs on. You can choose another port instead of 8088.
       - "8088:80"
